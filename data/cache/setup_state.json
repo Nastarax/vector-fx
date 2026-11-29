@@ -152,7 +152,7 @@
  "SILVER": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 14
+  "loc": 17
  },
  "EURUSD": {
   "setup": "extended",
@@ -172,6 +172,6 @@
  "XAUUSD": {
   "setup": "extended",
   "bias": "Very Bearish",
-  "loc": 26
+  "loc": 29
  }
 }
