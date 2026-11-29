@@ -102,7 +102,7 @@
  "NZDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 20
+  "loc": 21
  },
  "DAX": {
   "setup": null,
@@ -132,12 +132,12 @@
  "AUDCHF": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 26
+  "loc": 28
  },
  "GBPUSD": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 19
+  "loc": 17
  },
  "EURCHF": {
   "setup": "extended",
@@ -162,7 +162,7 @@
  "CADCHF": {
   "setup": "mid",
   "bias": "Bearish",
-  "loc": 50
+  "loc": 56
  },
  "AUDUSD": {
   "setup": "extended",
