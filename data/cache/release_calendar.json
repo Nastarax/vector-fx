@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T09:12:39Z",
+  "generated": "2026-11-30T10:11:45Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -384,13 +384,13 @@
       "indicator": "retail_sales",
       "label": "Retail Sales",
       "source": "te",
-      "last_release": "2026-10-29",
+      "last_release": "2026-11-29",
       "period_days": 30,
       "period_basis": "derived",
-      "next_release": "2026-11-28",
+      "next_release": "2026-12-29",
       "next_basis": "estimated",
-      "days_until": -2,
-      "status": "due",
+      "days_until": 29,
+      "status": "upcoming",
       "last_checked": null
     },
     "CHF|retail_sales": {
