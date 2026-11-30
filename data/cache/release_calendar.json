@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T14:10:33Z",
+  "generated": "2026-11-30T15:10:33Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -62,12 +62,12 @@
       "indicator": "gdp",
       "label": "GDP",
       "source": "te",
-      "last_release": "2026-11-16",
-      "period_days": 47,
+      "last_release": "2026-11-30",
+      "period_days": 20,
       "period_basis": "derived",
-      "next_release": "2027-01-02",
+      "next_release": "2026-12-20",
       "next_basis": "estimated",
-      "days_until": 33,
+      "days_until": 20,
       "status": "upcoming",
       "last_checked": null
     },
@@ -573,7 +573,7 @@
       "next_basis": "estimated",
       "days_until": -16,
       "status": "due",
-      "last_checked": "2026-11-30T00:11:17Z"
+      "last_checked": "2026-11-30T15:10:33Z"
     },
     "EUR|cpi": {
       "currency": "EUR",
