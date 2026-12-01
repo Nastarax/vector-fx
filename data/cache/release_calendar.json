@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T15:12:43Z",
+  "generated": "2026-12-01T16:00:21Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -398,12 +398,12 @@
       "indicator": "retail_sales",
       "label": "Retail Sales",
       "source": "te",
-      "last_release": "2026-11-02",
+      "last_release": "2026-12-01",
       "period_days": 30,
       "period_basis": "derived",
-      "next_release": "2026-12-02",
+      "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 1,
+      "days_until": 30,
       "status": "upcoming",
       "last_checked": null
     },
@@ -832,13 +832,13 @@
       "indicator": "unemployment_rate",
       "label": "Unemployment Rate",
       "source": "te",
-      "last_release": "2026-10-29",
+      "last_release": "2026-11-30",
       "period_days": 31,
       "period_basis": "derived",
-      "next_release": "2026-11-29",
+      "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": -2,
-      "status": "due",
+      "days_until": 30,
+      "status": "upcoming",
       "last_checked": null
     },
     "CHF|unemployment_rate": {
@@ -1056,14 +1056,14 @@
       "indicator": "jolts",
       "label": "JOLTS",
       "source": "investing",
-      "last_release": "2026-11-03",
+      "last_release": "2026-12-01",
       "period_days": 28,
       "period_basis": "derived",
-      "next_release": "2026-12-01",
+      "next_release": "2026-12-29",
       "next_basis": "estimated",
-      "days_until": 0,
-      "status": "due",
-      "last_checked": "2026-11-03T23:16:28Z"
+      "days_until": 28,
+      "status": "upcoming",
+      "last_checked": "2026-12-01T16:00:21Z"
     },
     "USD|jobless_claims": {
       "currency": "USD",
