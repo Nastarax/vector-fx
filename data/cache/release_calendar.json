@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:13:49Z",
+  "generated": "2026-12-01T15:12:43Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -573,19 +573,19 @@
       "next_basis": "estimated",
       "days_until": -17,
       "status": "due",
-      "last_checked": "2026-12-01T00:10:35Z"
+      "last_checked": "2026-12-01T15:12:43Z"
     },
     "EUR|cpi": {
       "currency": "EUR",
       "indicator": "cpi",
       "label": "CPI YoY",
       "source": "investing",
-      "last_release": "2026-11-18",
+      "last_release": "2026-12-01",
       "period_days": 31,
       "period_basis": "derived",
-      "next_release": "2026-12-19",
+      "next_release": "2027-01-01",
       "next_basis": "estimated",
-      "days_until": 18,
+      "days_until": 31,
       "status": "upcoming",
       "last_checked": null
     },

@@ -12,10 +12,10 @@
     "previous": 3.1
   },
   "EUR": {
-    "date": "2026-11-18",
-    "actual": 4.0,
-    "forecast": 4.0,
-    "previous": 3.8
+    "date": "2026-12-01",
+    "actual": 3.7,
+    "forecast": 3.8,
+    "previous": 4.0
   },
   "GBP": {
     "date": "2026-11-18",
