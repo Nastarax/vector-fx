@@ -2,17 +2,27 @@
  "USDCAD": {
   "setup": "extended",
   "bias": "Very Bullish",
-  "loc": 80
- },
- "USDJPY": {
-  "setup": "extended",
-  "bias": "Bullish",
-  "loc": 86
+  "loc": 73
  },
  "PLATINUM": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 10
+  "loc": 15
+ },
+ "USDJPY": {
+  "setup": "extended",
+  "bias": "Bullish",
+  "loc": 89
+ },
+ "CHFJPY": {
+  "setup": "watch",
+  "bias": "Bullish",
+  "loc": 32
+ },
+ "NZDCAD": {
+  "setup": "watch",
+  "bias": "Bullish",
+  "loc": 13
  },
  "NASDAQ": {
   "setup": "watch",
@@ -20,158 +30,148 @@
   "loc": 33
  },
  "USDCHF": {
-  "setup": "extended",
-  "bias": "Bullish",
-  "loc": 91
- },
- "NZDCAD": {
-  "setup": "watch",
-  "bias": "Bullish",
-  "loc": 11
- },
- "NIKKEI": {
-  "setup": "watch",
-  "bias": "Bullish",
-  "loc": 16
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 83
  },
  "EURCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 14
+  "loc": 12
  },
- "GBPAUD": {
+ "NIKKEI": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 80
- },
- "CHFJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 40
- },
- "EURAUD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 76
- },
- "GBPCAD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 13
+  "loc": 27
  },
  "NZDJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 7
- },
- "UK100": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 58
+  "loc": 15
  },
  "EURGBP": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 16
+  "loc": 15
+ },
+ "EURAUD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 72
  },
  "AUDCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 16
+  "loc": 20
  },
- "NZDCHF": {
+ "UK100": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 21
+  "loc": 66
  },
  "EURJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 8
+  "loc": 22
+ },
+ "GBPCAD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 20
  },
  "GBPJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 15
- },
- "EURNZD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 81
- },
- "GBPCHF": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 51
- },
- "DAX": {
   "setup": null,
   "bias": "Neutral",
   "loc": 29
  },
  "AUDJPY": {
-  "setup": "extended",
-  "bias": "Bearish",
-  "loc": 16
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 25
  },
- "EURCHF": {
-  "setup": "extended",
-  "bias": "Bearish",
-  "loc": 29
+ "EURNZD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 83
+ },
+ "GBPAUD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 77
+ },
+ "CADJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 48
+ },
+ "DAX": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 36
  },
  "GBPNZD": {
   "setup": "watch",
   "bias": "Bearish",
-  "loc": 81
- },
- "CADJPY": {
-  "setup": "mid",
-  "bias": "Bearish",
-  "loc": 43
- },
- "AUDCHF": {
-  "setup": "extended",
-  "bias": "Bearish",
-  "loc": 29
- },
- "NZDUSD": {
-  "setup": "extended",
-  "bias": "Bearish",
-  "loc": 6
+  "loc": 83
  },
  "AUDNZD": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 28
+  "loc": 35
  },
- "CADCHF": {
-  "setup": "watch",
+ "NZDCHF": {
+  "setup": "extended",
   "bias": "Bearish",
-  "loc": 72
+  "loc": 21
+ },
+ "NZDUSD": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 10
+ },
+ "EURCHF": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 30
+ },
+ "GBPCHF": {
+  "setup": "mid",
+  "bias": "Bearish",
+  "loc": 53
+ },
+ "AUDCHF": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 33
+ },
+ "XAUUSD": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 30
  },
  "SILVER": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 15
+  "loc": 19
  },
  "EURUSD": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 5
+  "loc": 14
+ },
+ "CADCHF": {
+  "setup": "watch",
+  "bias": "Bearish",
+  "loc": 67
  },
  "GBPUSD": {
   "setup": "extended",
   "bias": "Very Bearish",
-  "loc": 5
- },
- "XAUUSD": {
-  "setup": "extended",
-  "bias": "Very Bearish",
-  "loc": 28
+  "loc": 15
  },
  "AUDUSD": {
   "setup": "extended",
   "bias": "Very Bearish",
-  "loc": 11
+  "loc": 18
  }
 }
