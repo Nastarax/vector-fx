@@ -36,10 +36,10 @@
     "previous": 4.1
   },
   "CHF": {
-    "date": "2026-11-03",
-    "actual": 1.5,
-    "forecast": 1.3,
-    "previous": 1.0
+    "date": "2026-12-02",
+    "actual": 1.4,
+    "forecast": null,
+    "previous": 1.5
   },
   "JPY": {
     "date": "2026-11-19",
