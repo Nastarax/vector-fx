@@ -30,9 +30,9 @@
     "previous": 51.3
   },
   "CAD": {
-    "date": "2026-10-01",
-    "actual": 48.1,
-    "previous": 48.3,
+    "date": "2026-11-01",
+    "actual": 47.7,
+    "previous": 48.1,
     "forecast": null
   },
   "NZD": {
@@ -42,9 +42,9 @@
     "forecast": null
   },
   "CHF": {
-    "date": "2026-10-01",
-    "actual": 59.9,
-    "previous": 59.8,
+    "date": "2026-11-01",
+    "actual": 57.7,
+    "previous": 59.9,
     "forecast": null
   }
 }
