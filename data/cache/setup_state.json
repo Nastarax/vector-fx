@@ -1,177 +1,177 @@
 {
  "USDCAD": {
   "setup": "extended",
-  "bias": "Bullish",
-  "loc": 75
+  "bias": "Very Bullish",
+  "loc": 77
  },
  "USDJPY": {
   "setup": "extended",
   "bias": "Bullish",
-  "loc": 82
+  "loc": 89
  },
- "NZDCAD": {
-  "setup": "watch",
+ "USDCHF": {
+  "setup": "extended",
   "bias": "Bullish",
-  "loc": 3
+  "loc": 97
  },
  "PLATINUM": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 23
- },
- "USDCHF": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 93
- },
- "CHFJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 7
- },
- "NZDJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 9
+  "loc": 11
  },
  "EURAUD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 62
+  "setup": "extended",
+  "bias": "Bullish",
+  "loc": 71
+ },
+ "NZDCAD": {
+  "setup": "watch",
+  "bias": "Bullish",
+  "loc": 1
  },
  "EURCAD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 4
- },
- "NASDAQ": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 39
- },
- "EURGBP": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 16
+  "setup": "watch",
+  "bias": "Bullish",
+  "loc": 2
  },
  "GBPAUD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 66
+  "setup": "extended",
+  "bias": "Bullish",
+  "loc": 75
  },
- "NIKKEI": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 36
+ "NASDAQ": {
+  "setup": "mid",
+  "bias": "Bullish",
+  "loc": 43
  },
  "UK100": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 100
+  "setup": "extended",
+  "bias": "Bullish",
+  "loc": 93
  },
  "GBPCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 3
+  "loc": 1
  },
- "AUDCAD": {
+ "NIKKEI": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 15
- },
- "EURJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 8
+  "loc": 24
  },
  "GBPJPY": {
   "setup": null,
   "bias": "Neutral",
   "loc": 16
  },
- "CADJPY": {
+ "NZDJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 63
+  "loc": 5
+ },
+ "EURJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 9
+ },
+ "CHFJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 5
+ },
+ "EURGBP": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 18
  },
  "EURNZD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 79
+  "loc": 85
+ },
+ "GBPCHF": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 70
+ },
+ "AUDCAD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 6
  },
  "NZDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 32
+  "loc": 30
  },
  "DAX": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 53
- },
- "AUDJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 27
- },
- "NZDUSD": {
-  "setup": "extended",
-  "bias": "Bearish",
-  "loc": 2
- },
- "GBPNZD": {
-  "setup": "watch",
-  "bias": "Bearish",
-  "loc": 79
+  "loc": 48
  },
  "EURCHF": {
-  "setup": "mid",
-  "bias": "Bearish",
-  "loc": 47
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 50
  },
- "GBPCHF": {
-  "setup": "watch",
-  "bias": "Bearish",
-  "loc": 66
+ "GBPNZD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 85
  },
- "AUDNZD": {
-  "setup": "mid",
-  "bias": "Bearish",
-  "loc": 43
+ "CADJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 69
  },
- "CADCHF": {
-  "setup": "watch",
+ "AUDJPY": {
+  "setup": "extended",
   "bias": "Bearish",
-  "loc": 89
+  "loc": 20
  },
  "AUDCHF": {
   "setup": "mid",
   "bias": "Bearish",
-  "loc": 45
+  "loc": 40
  },
- "EURUSD": {
-  "setup": "extended",
+ "CADCHF": {
+  "setup": "watch",
   "bias": "Bearish",
-  "loc": 2
+  "loc": 95
  },
  "GBPUSD": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 2
+  "loc": 0
+ },
+ "NZDUSD": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 0
+ },
+ "AUDNZD": {
+  "setup": "mid",
+  "bias": "Bearish",
+  "loc": 37
+ },
+ "EURUSD": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 0
  },
  "XAUUSD": {
   "setup": "extended",
-  "bias": "Bearish",
-  "loc": 33
+  "bias": "Very Bearish",
+  "loc": 30
  },
  "SILVER": {
   "setup": "extended",
-  "bias": "Bearish",
-  "loc": 27
+  "bias": "Very Bearish",
+  "loc": 17
  },
  "AUDUSD": {
   "setup": "extended",
   "bias": "Very Bearish",
-  "loc": 13
+  "loc": 5
  }
 }
