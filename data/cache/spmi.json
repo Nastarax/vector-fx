@@ -1,33 +1,33 @@
 {
   "USD": {
-    "date": "2026-11-04",
-    "actual": 54.5,
-    "forecast": 54.8,
-    "previous": 54.9
+    "date": "2026-12-03",
+    "actual": 55.8,
+    "forecast": 54.6,
+    "previous": 54.5
   },
   "EUR": {
-    "date": "2026-11-04",
+    "date": "2026-12-03",
     "actual": 51.4,
-    "forecast": 51.7,
-    "previous": 53.0
+    "forecast": 51.2,
+    "previous": 51.4
   },
   "GBP": {
-    "date": "2026-11-04",
-    "actual": 52.8,
-    "forecast": 53.1,
-    "previous": 52.1
+    "date": "2026-12-03",
+    "actual": 53.3,
+    "forecast": 52.0,
+    "previous": 52.8
   },
   "AUD": {
-    "date": "2026-11-03",
-    "actual": 48.5,
-    "forecast": 47.8,
-    "previous": 51.9
+    "date": "2026-12-02",
+    "actual": 46.3,
+    "forecast": 46.2,
+    "previous": 48.5
   },
   "JPY": {
-    "date": "2026-11-05",
-    "actual": 51.7,
-    "forecast": 52.0,
-    "previous": 51.3
+    "date": "2026-12-03",
+    "actual": 50.9,
+    "forecast": 50.5,
+    "previous": 51.7
   },
   "CAD": {
     "date": "2026-11-01",
