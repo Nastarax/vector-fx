@@ -18,16 +18,16 @@
     "previous": 56.7
   },
   "USD": {
-    "date": "2026-11-02",
-    "actual": 55.5,
-    "forecast": 54.5,
-    "previous": 54.5
+    "date": "2026-12-01",
+    "actual": 55.4,
+    "forecast": 55.0,
+    "previous": 55.5
   },
   "GBP": {
-    "date": "2026-11-02",
-    "actual": 52.8,
-    "forecast": 52.8,
-    "previous": 51.9
+    "date": "2026-12-01",
+    "actual": 53.0,
+    "forecast": 52.7,
+    "previous": 52.8
   },
   "EUR": {
     "date": "2026-11-02",

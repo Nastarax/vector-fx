@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T19:25:07Z",
+  "generated": "2026-12-04T00:23:14Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -118,14 +118,14 @@
       "indicator": "mpmi",
       "label": "Manufacturing PMI",
       "source": "investing",
-      "last_release": "2026-11-02",
+      "last_release": "2026-12-01",
       "period_days": 30,
       "period_basis": "default",
-      "next_release": "2026-12-02",
+      "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": -1,
-      "status": "due",
-      "last_checked": "2026-11-04T18:10:36Z"
+      "days_until": 28,
+      "status": "upcoming",
+      "last_checked": "2026-12-04T00:23:14Z"
     },
     "EUR|mpmi": {
       "currency": "EUR",
@@ -146,14 +146,14 @@
       "indicator": "mpmi",
       "label": "Manufacturing PMI",
       "source": "investing",
-      "last_release": "2026-11-02",
+      "last_release": "2026-12-01",
       "period_days": 30,
       "period_basis": "default",
-      "next_release": "2026-12-02",
+      "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": -1,
-      "status": "due",
-      "last_checked": "2026-11-02T13:21:06Z"
+      "days_until": 28,
+      "status": "upcoming",
+      "last_checked": "2026-12-04T00:23:14Z"
     },
     "JPY|mpmi": {
       "currency": "JPY",
@@ -573,7 +573,7 @@
       "next_basis": "estimated",
       "days_until": -19,
       "status": "due",
-      "last_checked": "2026-12-02T00:10:48Z"
+      "last_checked": "2026-12-04T00:23:14Z"
     },
     "EUR|cpi": {
       "currency": "EUR",
@@ -804,13 +804,13 @@
       "indicator": "unemployment_rate",
       "label": "Unemployment Rate",
       "source": "te",
-      "last_release": "2026-10-30",
+      "last_release": "2026-12-02",
       "period_days": 30,
       "period_basis": "derived",
-      "next_release": "2026-11-29",
+      "next_release": "2027-01-01",
       "next_basis": "estimated",
-      "days_until": -4,
-      "status": "due",
+      "days_until": 29,
+      "status": "upcoming",
       "last_checked": null
     },
     "GBP|unemployment_rate": {
@@ -919,10 +919,10 @@
       "last_release": null,
       "period_days": 30,
       "period_basis": "default",
-      "next_release": "2026-12-03",
+      "next_release": "2026-12-17",
       "next_basis": "exact",
-      "days_until": 0,
-      "status": "due",
+      "days_until": 14,
+      "status": "upcoming",
       "last_checked": null
     },
     "GBP|rates": {
