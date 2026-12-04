@@ -1,15 +1,30 @@
 {
- "USDCAD": {
+ "EURAUD": {
   "setup": "extended",
-  "bias": "Very Bullish",
-  "loc": 77
+  "bias": "Bullish",
+  "loc": 74
  },
  "USDJPY": {
   "setup": "extended",
   "bias": "Bullish",
-  "loc": 89
+  "loc": 84
  },
  "USDCHF": {
+  "setup": "extended",
+  "bias": "Bullish",
+  "loc": 91
+ },
+ "USDCAD": {
+  "setup": "mid",
+  "bias": "Bullish",
+  "loc": 63
+ },
+ "GBPAUD": {
+  "setup": "extended",
+  "bias": "Bullish",
+  "loc": 80
+ },
+ "UK100": {
   "setup": "extended",
   "bias": "Bullish",
   "loc": 97
@@ -17,112 +32,117 @@
  "PLATINUM": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 11
- },
- "EURAUD": {
-  "setup": "extended",
-  "bias": "Bullish",
-  "loc": 71
- },
- "NZDCAD": {
-  "setup": "watch",
-  "bias": "Bullish",
-  "loc": 1
+  "loc": 25
  },
  "EURCAD": {
-  "setup": "watch",
-  "bias": "Bullish",
-  "loc": 2
- },
- "GBPAUD": {
-  "setup": "extended",
-  "bias": "Bullish",
-  "loc": 75
- },
- "NASDAQ": {
-  "setup": "mid",
-  "bias": "Bullish",
-  "loc": 43
- },
- "UK100": {
-  "setup": "extended",
-  "bias": "Bullish",
-  "loc": 93
- },
- "GBPCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 1
+  "loc": 4
+ },
+ "NZDCAD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 5
  },
  "NIKKEI": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 24
+  "loc": 36
  },
- "GBPJPY": {
+ "NASDAQ": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 16
- },
- "NZDJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 5
+  "loc": 34
  },
  "EURJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 9
+  "loc": 14
  },
- "CHFJPY": {
+ "GBPJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 5
+  "loc": 24
  },
- "EURGBP": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 18
- },
- "EURNZD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 85
- },
- "GBPCHF": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 70
- },
- "AUDCAD": {
+ "NZDJPY": {
   "setup": null,
   "bias": "Neutral",
   "loc": 6
  },
- "NZDCHF": {
+ "EURGBP": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 30
+  "loc": 11
+ },
+ "EURNZD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 92
+ },
+ "GBPCAD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 6
  },
  "DAX": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 48
- },
- "EURCHF": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 50
- },
- "GBPNZD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 85
+  "loc": 54
  },
  "CADJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 69
+  "loc": 79
+ },
+ "CHFJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 6
+ },
+ "EURCHF": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 56
+ },
+ "GBPCHF": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 82
+ },
+ "NZDCHF": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 29
+ },
+ "GBPNZD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 95
+ },
+ "AUDCAD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 3
+ },
+ "CADCHF": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 94
+ },
+ "EURUSD": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 9
+ },
+ "GBPUSD": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 13
+ },
+ "NZDUSD": {
+  "setup": "extended",
+  "bias": "Bearish",
+  "loc": 6
  },
  "AUDJPY": {
   "setup": "extended",
@@ -134,44 +154,24 @@
   "bias": "Bearish",
   "loc": 40
  },
- "CADCHF": {
-  "setup": "watch",
-  "bias": "Bearish",
-  "loc": 95
- },
- "GBPUSD": {
-  "setup": "extended",
-  "bias": "Bearish",
-  "loc": 0
- },
- "NZDUSD": {
-  "setup": "extended",
-  "bias": "Bearish",
-  "loc": 0
- },
  "AUDNZD": {
   "setup": "mid",
   "bias": "Bearish",
-  "loc": 37
- },
- "EURUSD": {
-  "setup": "extended",
-  "bias": "Bearish",
-  "loc": 0
+  "loc": 38
  },
  "XAUUSD": {
-  "setup": "extended",
-  "bias": "Very Bearish",
-  "loc": 30
+  "setup": "mid",
+  "bias": "Bearish",
+  "loc": 40
  },
  "SILVER": {
   "setup": "extended",
-  "bias": "Very Bearish",
-  "loc": 17
+  "bias": "Bearish",
+  "loc": 26
  },
  "AUDUSD": {
   "setup": "extended",
   "bias": "Very Bearish",
-  "loc": 5
+  "loc": 7
  }
 }

@@ -37632,9 +37632,9 @@
   "date": "2026-12-04",
   "front": "CLF27.NYM",
   "m12": "CLZ27.NYM",
-  "front_px": 83.99,
-  "m12_px": 72.38,
-  "spread_pct": 13.823,
+  "front_px": 82.06,
+  "m12_px": 71.1,
+  "spread_pct": 13.356,
   "source": "yfinance"
  }
 }
