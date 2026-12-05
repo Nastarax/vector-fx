@@ -2,12 +2,12 @@
  "USDJPY": {
   "setup": "extended",
   "bias": "Bullish",
-  "loc": 86
+  "loc": 90
  },
  "USDCHF": {
   "setup": "extended",
   "bias": "Bullish",
-  "loc": 94
+  "loc": 96
  },
  "USDCAD": {
   "setup": "extended",
@@ -15,9 +15,9 @@
   "loc": 68
  },
  "EURAUD": {
-  "setup": "extended",
+  "setup": "mid",
   "bias": "Bullish",
-  "loc": 74
+  "loc": 62
  },
  "GBPAUD": {
   "setup": "extended",
@@ -27,12 +27,12 @@
  "GBPJPY": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 24
+  "loc": 23
  },
  "EURCAD": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 6
+  "loc": 10
  },
  "GBPCAD": {
   "setup": "watch",
@@ -47,12 +47,12 @@
  "GBPCHF": {
   "setup": "extended",
   "bias": "Bullish",
-  "loc": 85
+  "loc": 81
  },
  "NIKKEI": {
-  "setup": "mid",
+  "setup": "watch",
   "bias": "Bullish",
-  "loc": 36
+  "loc": 24
  },
  "UK100": {
   "setup": "extended",
@@ -67,7 +67,7 @@
  "NZDJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 6
+  "loc": 10
  },
  "PLATINUM": {
   "setup": null,
@@ -77,12 +77,12 @@
  "EURCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 58
+  "loc": 57
  },
  "NZDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 30
+  "loc": 34
  },
  "NASDAQ": {
   "setup": null,
@@ -92,7 +92,7 @@
  "EURNZD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 92
+  "loc": 83
  },
  "GBPNZD": {
   "setup": null,
@@ -107,47 +107,47 @@
  "CADJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 75
+  "loc": 71
  },
  "CHFJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 2
+  "loc": 3
  },
  "AUDCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 2
+  "loc": 3
  },
  "EURGBP": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 11
+  "loc": 13
  },
  "GBPUSD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 12
+  "loc": 8
  },
  "AUDJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 19
+  "loc": 29
  },
  "AUDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 39
+  "loc": 49
  },
  "CADCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 92
+  "loc": 95
  },
  "EURUSD": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 7
+  "loc": 4
  },
  "NZDUSD": {
   "setup": "extended",
