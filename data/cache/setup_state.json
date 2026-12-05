@@ -62,7 +62,7 @@
  "EURJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 14
+  "loc": 0
  },
  "NZDJPY": {
   "setup": null,
@@ -127,7 +127,7 @@
  "GBPUSD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 8
+  "loc": 12
  },
  "AUDJPY": {
   "setup": null,
