@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T12:10:34Z",
+  "generated": "2026-12-07T21:11:54Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -573,7 +573,7 @@
       "next_basis": "estimated",
       "days_until": -23,
       "status": "due",
-      "last_checked": "2026-12-07T12:10:34Z"
+      "last_checked": "2026-12-07T21:11:54Z"
     },
     "EUR|cpi": {
       "currency": "EUR",
@@ -846,13 +846,13 @@
       "indicator": "unemployment_rate",
       "label": "Unemployment Rate",
       "source": "te",
-      "last_release": "2026-11-05",
+      "last_release": "2026-12-07",
       "period_days": 30,
       "period_basis": "derived",
-      "next_release": "2026-12-05",
+      "next_release": "2027-01-06",
       "next_basis": "estimated",
-      "days_until": -2,
-      "status": "due",
+      "days_until": 30,
+      "status": "upcoming",
       "last_checked": null
     },
     "AUD|unemployment_rate": {
