@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T19:12:07Z",
+  "generated": "2026-12-08T21:26:07Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -573,7 +573,7 @@
       "next_basis": "estimated",
       "days_until": -24,
       "status": "due",
-      "last_checked": "2026-12-08T10:12:41Z"
+      "last_checked": "2026-12-08T21:26:07Z"
     },
     "EUR|cpi": {
       "currency": "EUR",
