@@ -1,8 +1,8 @@
 {
   "USD": {
-    "date": "2026-12-09",
+    "date": "",
     "current": 4.0,
-    "forecast": 4.25
+    "forecast": 4.0
   },
   "EUR": {
     "date": "2026-12-17",
@@ -25,18 +25,18 @@
     "forecast": 0.0
   },
   "AUD": {
-    "date": "2026-12-09",
+    "date": "2026-12-22",
     "current": 4.85,
     "forecast": 4.85
   },
   "CAD": {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "current": 2.5,
-    "forecast": 2.75
+    "forecast": 2.5
   },
   "NZD": {
-    "date": "2026-12-09",
-    "current": 2.75,
+    "date": "2027-02-10",
+    "current": 3.0,
     "forecast": 3.0
   }
 }
