@@ -1,8 +1,8 @@
 {
   "USD": {
-    "date": "",
-    "current": 4.0,
-    "forecast": 4.0
+    "date": "2026-12-30",
+    "current": 3.6,
+    "forecast": 3.6
   },
   "EUR": {
     "date": "2026-12-17",
@@ -20,7 +20,7 @@
     "forecast": 1.5
   },
   "CHF": {
-    "date": "2026-12-10",
+    "date": "2026-12-16",
     "current": 0.0,
     "forecast": 0.0
   },
