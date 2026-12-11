@@ -1,9 +1,9 @@
 {
   "USD": {
-    "date": "2026-10-14",
+    "date": "2026-12-10",
     "actual": 3.7,
-    "forecast": 3.6,
-    "previous": 3.4
+    "forecast": 3.7,
+    "previous": 3.7
   },
   "CAD": {
     "date": "2026-11-16",
