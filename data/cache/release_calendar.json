@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T10:16:29Z",
+  "generated": "2026-12-11T12:09:16Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -1070,13 +1070,13 @@
       "indicator": "jobless_claims",
       "label": "Unemployment Claims",
       "source": "te",
-      "last_release": "2026-12-03",
+      "last_release": "2026-12-10",
       "period_days": 7,
       "period_basis": "derived",
-      "next_release": "2026-12-10",
+      "next_release": "2026-12-17",
       "next_basis": "estimated",
-      "days_until": -1,
-      "status": "due",
+      "days_until": 6,
+      "status": "upcoming",
       "last_checked": null
     },
     "JPY|household_spending": {
