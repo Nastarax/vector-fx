@@ -12,7 +12,7 @@
  "GBPCHF": {
   "setup": "extended",
   "bias": "Bullish",
-  "loc": 86
+  "loc": 87
  },
  "USDCHF": {
   "setup": "extended",
@@ -87,7 +87,7 @@
  "GBPUSD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 2
+  "loc": 3
  },
  "NZDJPY": {
   "setup": null,
@@ -107,7 +107,7 @@
  "AUDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 44
+  "loc": 45
  },
  "XAUUSD": {
   "setup": null,
@@ -152,7 +152,7 @@
  "CADCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 92
+  "loc": 95
  },
  "CHFJPY": {
   "setup": null,
