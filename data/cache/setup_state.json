@@ -57,7 +57,7 @@
  "PLATINUM": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 12
+  "loc": 11
  },
  "USDJPY": {
   "setup": null,
@@ -162,7 +162,7 @@
  "SILVER": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 18
+  "loc": 21
  },
  "AUDUSD": {
   "setup": null,
