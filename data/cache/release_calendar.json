@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T17:02:02Z",
+  "generated": "2026-12-14T18:00:29Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -461,7 +461,7 @@
       "next_basis": "estimated",
       "days_until": -6,
       "status": "due",
-      "last_checked": "2026-12-14T08:00:23Z"
+      "last_checked": "2026-12-14T18:00:29Z"
     },
     "EUR|consumer_conf": {
       "currency": "EUR",
