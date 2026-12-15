@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T08:07:53Z",
+  "generated": "2026-12-15T17:54:27Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -510,13 +510,13 @@
       "indicator": "consumer_conf",
       "label": "Consumer Conf",
       "source": "te",
-      "last_release": "2026-11-06",
+      "last_release": "2026-12-14",
       "period_days": 28,
       "period_basis": "derived",
-      "next_release": "2026-12-04",
+      "next_release": "2027-01-11",
       "next_basis": "estimated",
-      "days_until": -11,
-      "status": "due",
+      "days_until": 27,
+      "status": "upcoming",
       "last_checked": null
     },
     "AUD|consumer_conf": {
