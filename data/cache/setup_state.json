@@ -2,52 +2,37 @@
  "EURCAD": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 24
- },
- "GBPCAD": {
-  "setup": "watch",
-  "bias": "Bullish",
-  "loc": 16
- },
- "UK100": {
-  "setup": "mid",
-  "bias": "Bullish",
-  "loc": 61
+  "loc": 22
  },
  "USDCAD": {
   "setup": "extended",
   "bias": "Bullish",
-  "loc": 95
+  "loc": 93
  },
- "GBPJPY": {
+ "AUDCAD": {
+  "setup": "watch",
+  "bias": "Bullish",
+  "loc": 2
+ },
+ "EURNZD": {
+  "setup": "extended",
+  "bias": "Bullish",
+  "loc": 84
+ },
+ "GBPCAD": {
   "setup": "watch",
   "bias": "Bullish",
   "loc": 11
  },
- "NZDCAD": {
-  "setup": "watch",
+ "UK100": {
+  "setup": "mid",
   "bias": "Bullish",
-  "loc": 19
- },
- "EURAUD": {
-  "setup": "extended",
-  "bias": "Bullish",
-  "loc": 97
- },
- "GBPAUD": {
-  "setup": "extended",
-  "bias": "Bullish",
-  "loc": 97
- },
- "GBPCHF": {
-  "setup": "extended",
-  "bias": "Bullish",
-  "loc": 82
+  "loc": 43
  },
  "PLATINUM": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 6
+  "loc": 12
  },
  "USDJPY": {
   "setup": null,
@@ -57,27 +42,32 @@
  "USDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 97
+  "loc": 100
  },
  "EURJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 10
+  "loc": 14
+ },
+ "GBPJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 11
  },
  "EURCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 88
+  "loc": 99
  },
- "AUDCAD": {
+ "NZDCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 2
+  "loc": 20
  },
  "NIKKEI": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 11
+  "loc": 24
  },
  "NASDAQ": {
   "setup": null,
@@ -87,91 +77,101 @@
  "DAX": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 29
- },
- "GBPUSD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 1
- },
- "NZDJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 13
- },
- "EURNZD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 86
- },
- "GBPNZD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 80
- },
- "NZDCHF": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 55
- },
- "XAUUSD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 33
- },
- "EURUSD": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 1
+  "loc": 19
  },
  "AUDJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 2
- },
- "CHFJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 3
- },
- "NZDUSD": {
-  "setup": null,
-  "bias": "Neutral",
   "loc": 1
  },
- "CADJPY": {
+ "EURAUD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 52
+  "loc": 99
+ },
+ "GBPNZD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 75
+ },
+ "GBPCHF": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 88
  },
  "EURGBP": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 41
+  "loc": 65
+ },
+ "AUDNZD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 3
  },
  "AUDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 36
+  "loc": 37
  },
- "SILVER": {
+ "XAUUSD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 11
+  "loc": 39
+ },
+ "EURUSD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 4
+ },
+ "GBPUSD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 3
+ },
+ "NZDJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 10
+ },
+ "CHFJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 0
+ },
+ "GBPAUD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 100
  },
  "AUDUSD": {
   "setup": null,
   "bias": "Neutral",
   "loc": 1
  },
- "AUDNZD": {
+ "NZDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 9
+  "loc": 65
+ },
+ "CADJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 59
  },
  "CADCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 98
+  "loc": 99
+ },
+ "SILVER": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 17
+ },
+ "NZDUSD": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 4
  }
 }
