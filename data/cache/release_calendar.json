@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T17:54:27Z",
+  "generated": "2026-12-15T20:02:54Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -461,7 +461,7 @@
       "next_basis": "estimated",
       "days_until": -7,
       "status": "due",
-      "last_checked": "2026-12-15T08:07:53Z"
+      "last_checked": "2026-12-15T20:02:54Z"
     },
     "EUR|consumer_conf": {
       "currency": "EUR",
@@ -524,13 +524,13 @@
       "indicator": "consumer_conf",
       "label": "Consumer Conf",
       "source": "te",
-      "last_release": "2026-11-09",
+      "last_release": "2026-12-14",
       "period_days": 35,
       "period_basis": "derived",
-      "next_release": "2026-12-14",
+      "next_release": "2027-01-18",
       "next_basis": "estimated",
-      "days_until": -1,
-      "status": "due",
+      "days_until": 34,
+      "status": "upcoming",
       "last_checked": null
     },
     "CAD|consumer_conf": {
@@ -678,13 +678,13 @@
       "indicator": "ppi",
       "label": "PPI YoY",
       "source": "te",
-      "last_release": "2026-11-13",
+      "last_release": "2026-12-15",
       "period_days": 29,
       "period_basis": "derived",
-      "next_release": "2026-12-12",
+      "next_release": "2027-01-13",
       "next_basis": "estimated",
-      "days_until": -3,
-      "status": "due",
+      "days_until": 29,
+      "status": "upcoming",
       "last_checked": null
     },
     "EUR|ppi": {
@@ -748,13 +748,13 @@
       "indicator": "ppi",
       "label": "PPI YoY",
       "source": "myfxbook",
-      "last_release": "",
+      "last_release": "2026-12-30",
       "period_days": 91,
       "period_basis": "derived",
-      "next_release": null,
+      "next_release": "2027-03-31",
       "next_basis": "estimated",
-      "days_until": null,
-      "status": "unknown",
+      "days_until": 106,
+      "status": "upcoming",
       "last_checked": null
     },
     "CAD|ppi": {
@@ -818,12 +818,12 @@
       "indicator": "unemployment_rate",
       "label": "Unemployment Rate",
       "source": "te",
-      "last_release": "2026-11-17",
-      "period_days": 29,
+      "last_release": "2026-12-15",
+      "period_days": 28,
       "period_basis": "derived",
-      "next_release": "2026-12-16",
+      "next_release": "2027-01-12",
       "next_basis": "estimated",
-      "days_until": 1,
+      "days_until": 28,
       "status": "upcoming",
       "last_checked": null
     },
