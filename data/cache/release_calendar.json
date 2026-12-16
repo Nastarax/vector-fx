@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:15:05Z",
+  "generated": "2026-12-16T08:07:42Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -706,14 +706,14 @@
       "indicator": "ppi",
       "label": "PPI YoY",
       "source": "investing",
-      "last_release": "2026-11-18",
+      "last_release": "2026-12-16",
       "period_days": 28,
       "period_basis": "derived",
-      "next_release": "2026-12-16",
+      "next_release": "2027-01-13",
       "next_basis": "estimated",
-      "days_until": 0,
-      "status": "due",
-      "last_checked": "2026-11-18T16:03:00Z"
+      "days_until": 28,
+      "status": "upcoming",
+      "last_checked": "2026-12-16T08:07:42Z"
     },
     "JPY|ppi": {
       "currency": "JPY",
