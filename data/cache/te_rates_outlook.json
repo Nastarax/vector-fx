@@ -5,12 +5,12 @@
     "forecast": 3.6
   },
   "EUR": {
-    "date": "",
-    "current": 2.65,
-    "forecast": 2.65
+    "date": "2026-12-18",
+    "current": 2.9,
+    "forecast": 2.9
   },
   "GBP": {
-    "date": "",
+    "date": "2027-02-04",
     "current": 4.0,
     "forecast": 4.0
   },
