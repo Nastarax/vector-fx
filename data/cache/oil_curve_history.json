@@ -37726,5 +37726,14 @@
   "m12_px": 70.24,
   "spread_pct": 12.09,
   "source": "yfinance"
+ },
+ "2026-12-17": {
+  "date": "2026-12-17",
+  "front": "CLF27.NYM",
+  "m12": "CLZ27.NYM",
+  "front_px": 80.39,
+  "m12_px": 71.46,
+  "spread_pct": 11.108,
+  "source": "yfinance"
  }
 }
