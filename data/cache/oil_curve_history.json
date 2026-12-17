@@ -37722,9 +37722,9 @@
   "date": "2026-12-16",
   "front": "CLF27.NYM",
   "m12": "CLZ27.NYM",
-  "front_px": 78.8,
-  "m12_px": 70.32,
-  "spread_pct": 10.761,
+  "front_px": 79.9,
+  "m12_px": 70.24,
+  "spread_pct": 12.09,
   "source": "yfinance"
  }
 }
