@@ -37741,8 +37741,8 @@
   "front": "CLF27.NYM",
   "m12": "CLZ27.NYM",
   "front_px": 81.6,
-  "m12_px": 70.72,
-  "spread_pct": 13.333,
+  "m12_px": 70.8,
+  "spread_pct": 13.235,
   "source": "yfinance"
  }
 }
