@@ -37740,9 +37740,9 @@
   "date": "2026-12-18",
   "front": "CLF27.NYM",
   "m12": "CLZ27.NYM",
-  "front_px": 81.6,
-  "m12_px": 70.8,
-  "spread_pct": 13.235,
+  "front_px": 81.25,
+  "m12_px": 70.46,
+  "spread_pct": 13.28,
   "source": "yfinance"
  }
 }
