@@ -6,15 +6,15 @@
     "previous": 3.7
   },
   "CAD": {
-    "date": "2026-11-16",
-    "actual": 3.1,
-    "forecast": 3.2,
+    "date": "2026-12-14",
+    "actual": 2.4,
+    "forecast": 2.6,
     "previous": 3.1
   },
   "EUR": {
-    "date": "2026-12-01",
+    "date": "2026-12-17",
     "actual": 3.7,
-    "forecast": 3.8,
+    "forecast": 3.7,
     "previous": 4.0
   },
   "GBP": {

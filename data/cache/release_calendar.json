@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T08:07:42Z",
+  "generated": "2026-12-20T22:16:50Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -11,7 +11,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-23",
       "next_basis": "estimated",
-      "days_until": 7,
+      "days_until": 3,
       "status": "upcoming",
       "last_checked": null
     },
@@ -25,7 +25,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": null
     },
@@ -39,7 +39,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-28",
       "next_basis": "estimated",
-      "days_until": 12,
+      "days_until": 8,
       "status": "upcoming",
       "last_checked": null
     },
@@ -53,7 +53,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-29",
       "next_basis": "estimated",
-      "days_until": 13,
+      "days_until": 9,
       "status": "upcoming",
       "last_checked": "2026-12-08T11:00:45Z"
     },
@@ -67,8 +67,8 @@
       "period_basis": "derived",
       "next_release": "2026-12-20",
       "next_basis": "estimated",
-      "days_until": 4,
-      "status": "upcoming",
+      "days_until": 0,
+      "status": "due",
       "last_checked": null
     },
     "AUD|gdp": {
@@ -81,7 +81,7 @@
       "period_basis": "derived",
       "next_release": "2027-03-03",
       "next_basis": "estimated",
-      "days_until": 77,
+      "days_until": 73,
       "status": "upcoming",
       "last_checked": null
     },
@@ -95,7 +95,7 @@
       "period_basis": "derived",
       "next_release": "2027-03-01",
       "next_basis": "estimated",
-      "days_until": 75,
+      "days_until": 71,
       "status": "upcoming",
       "last_checked": null
     },
@@ -109,7 +109,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-16",
       "next_basis": "estimated",
-      "days_until": 0,
+      "days_until": -4,
       "status": "due",
       "last_checked": null
     },
@@ -123,7 +123,7 @@
       "period_basis": "default",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": "2026-12-04T00:23:14Z"
     },
@@ -137,7 +137,7 @@
       "period_basis": "default",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": "2026-12-04T02:10:57Z"
     },
@@ -151,7 +151,7 @@
       "period_basis": "default",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": "2026-12-04T00:23:14Z"
     },
@@ -165,7 +165,7 @@
       "period_basis": "default",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": "2026-12-04T02:10:57Z"
     },
@@ -179,7 +179,7 @@
       "period_basis": "default",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": "2026-12-02T05:09:28Z"
     },
@@ -193,7 +193,7 @@
       "period_basis": "default",
       "next_release": "2026-12-30",
       "next_basis": "estimated",
-      "days_until": 14,
+      "days_until": 10,
       "status": "upcoming",
       "last_checked": "2026-12-01T05:09:28Z"
     },
@@ -207,7 +207,7 @@
       "period_basis": "default",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": "2026-12-04T02:10:57Z"
     },
@@ -221,7 +221,7 @@
       "period_basis": "default",
       "next_release": "2027-01-09",
       "next_basis": "estimated",
-      "days_until": 24,
+      "days_until": 20,
       "status": "upcoming",
       "last_checked": "2026-12-12T08:09:40Z"
     },
@@ -235,7 +235,7 @@
       "period_basis": "default",
       "next_release": "2027-01-02",
       "next_basis": "estimated",
-      "days_until": 17,
+      "days_until": 13,
       "status": "upcoming",
       "last_checked": "2026-11-04T18:10:36Z"
     },
@@ -249,7 +249,7 @@
       "period_basis": "default",
       "next_release": "2027-01-02",
       "next_basis": "estimated",
-      "days_until": 17,
+      "days_until": 13,
       "status": "upcoming",
       "last_checked": "2026-11-04T19:04:39Z"
     },
@@ -263,7 +263,7 @@
       "period_basis": "default",
       "next_release": "2027-01-02",
       "next_basis": "estimated",
-      "days_until": 17,
+      "days_until": 13,
       "status": "upcoming",
       "last_checked": "2026-11-04T19:04:39Z"
     },
@@ -277,7 +277,7 @@
       "period_basis": "default",
       "next_release": "2027-01-02",
       "next_basis": "estimated",
-      "days_until": 17,
+      "days_until": 13,
       "status": "upcoming",
       "last_checked": "2026-10-04T16:10:55Z"
     },
@@ -291,7 +291,7 @@
       "period_basis": "default",
       "next_release": "2027-01-03",
       "next_basis": "estimated",
-      "days_until": 18,
+      "days_until": 14,
       "status": "upcoming",
       "last_checked": "2026-12-03T19:25:07Z"
     },
@@ -305,7 +305,7 @@
       "period_basis": "default",
       "next_release": "2027-01-01",
       "next_basis": "estimated",
-      "days_until": 16,
+      "days_until": 12,
       "status": "upcoming",
       "last_checked": "2026-12-04T02:10:57Z"
     },
@@ -319,7 +319,7 @@
       "period_basis": "default",
       "next_release": "2027-01-03",
       "next_basis": "estimated",
-      "days_until": 18,
+      "days_until": 14,
       "status": "upcoming",
       "last_checked": "2026-12-03T19:25:07Z"
     },
@@ -333,7 +333,7 @@
       "period_basis": "default",
       "next_release": "2027-01-15",
       "next_basis": "estimated",
-      "days_until": 30,
+      "days_until": 26,
       "status": "upcoming",
       "last_checked": "2026-12-15T08:07:53Z"
     },
@@ -347,7 +347,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-16",
       "next_basis": "estimated",
-      "days_until": 0,
+      "days_until": -4,
       "status": "due",
       "last_checked": null
     },
@@ -361,7 +361,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-03",
       "next_basis": "estimated",
-      "days_until": 18,
+      "days_until": 14,
       "status": "upcoming",
       "last_checked": null
     },
@@ -375,8 +375,8 @@
       "period_basis": "derived",
       "next_release": "2026-12-18",
       "next_basis": "estimated",
-      "days_until": 2,
-      "status": "upcoming",
+      "days_until": -2,
+      "status": "due",
       "last_checked": null
     },
     "JPY|retail_sales": {
@@ -389,7 +389,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-29",
       "next_basis": "estimated",
-      "days_until": 13,
+      "days_until": 9,
       "status": "upcoming",
       "last_checked": null
     },
@@ -403,7 +403,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": null
     },
@@ -431,8 +431,8 @@
       "period_basis": "derived",
       "next_release": "2026-12-19",
       "next_basis": "estimated",
-      "days_until": 3,
-      "status": "upcoming",
+      "days_until": -1,
+      "status": "due",
       "last_checked": "2026-11-21T15:00:38Z"
     },
     "NZD|retail_sales": {
@@ -445,7 +445,7 @@
       "period_basis": "derived",
       "next_release": "2027-02-20",
       "next_basis": "estimated",
-      "days_until": 66,
+      "days_until": 62,
       "status": "upcoming",
       "last_checked": null
     },
@@ -459,7 +459,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-08",
       "next_basis": "estimated",
-      "days_until": -8,
+      "days_until": -12,
       "status": "due",
       "last_checked": "2026-12-15T20:02:54Z"
     },
@@ -473,7 +473,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-04",
       "next_basis": "estimated",
-      "days_until": -12,
+      "days_until": -16,
       "status": "due",
       "last_checked": null
     },
@@ -487,8 +487,8 @@
       "period_basis": "derived",
       "next_release": "2026-12-18",
       "next_basis": "estimated",
-      "days_until": 2,
-      "status": "upcoming",
+      "days_until": -2,
+      "status": "due",
       "last_checked": null
     },
     "JPY|consumer_conf": {
@@ -501,7 +501,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-02",
       "next_basis": "estimated",
-      "days_until": 17,
+      "days_until": 13,
       "status": "upcoming",
       "last_checked": null
     },
@@ -515,7 +515,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-11",
       "next_basis": "estimated",
-      "days_until": 26,
+      "days_until": 22,
       "status": "upcoming",
       "last_checked": null
     },
@@ -529,7 +529,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-18",
       "next_basis": "estimated",
-      "days_until": 33,
+      "days_until": 29,
       "status": "upcoming",
       "last_checked": null
     },
@@ -543,7 +543,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-02",
       "next_basis": "estimated",
-      "days_until": -14,
+      "days_until": -18,
       "status": "due",
       "last_checked": null
     },
@@ -552,13 +552,13 @@
       "indicator": "consumer_conf",
       "label": "Consumer Conf",
       "source": "te",
-      "last_release": "2026-09-15",
+      "last_release": "2026-12-15",
       "period_days": 91,
       "period_basis": "derived",
-      "next_release": "2026-12-15",
+      "next_release": "2027-03-16",
       "next_basis": "estimated",
-      "days_until": -1,
-      "status": "due",
+      "days_until": 86,
+      "status": "upcoming",
       "last_checked": null
     },
     "USD|cpi": {
@@ -571,7 +571,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-10",
       "next_basis": "estimated",
-      "days_until": 25,
+      "days_until": 21,
       "status": "upcoming",
       "last_checked": "2026-12-11T10:16:29Z"
     },
@@ -580,12 +580,12 @@
       "indicator": "cpi",
       "label": "CPI YoY",
       "source": "investing",
-      "last_release": "2026-12-01",
+      "last_release": "2026-12-17",
       "period_days": 31,
       "period_basis": "derived",
-      "next_release": "2027-01-01",
+      "next_release": "2027-01-17",
       "next_basis": "estimated",
-      "days_until": 16,
+      "days_until": 28,
       "status": "upcoming",
       "last_checked": null
     },
@@ -599,8 +599,8 @@
       "period_basis": "derived",
       "next_release": "2026-12-19",
       "next_basis": "estimated",
-      "days_until": 3,
-      "status": "upcoming",
+      "days_until": -1,
+      "status": "due",
       "last_checked": "2026-10-26T14:09:30Z"
     },
     "JPY|cpi": {
@@ -613,8 +613,8 @@
       "period_basis": "derived",
       "next_release": "2026-12-20",
       "next_basis": "estimated",
-      "days_until": 4,
-      "status": "upcoming",
+      "days_until": 0,
+      "status": "due",
       "last_checked": "2026-11-24T18:11:09Z"
     },
     "CHF|cpi": {
@@ -627,7 +627,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-02",
       "next_basis": "estimated",
-      "days_until": 17,
+      "days_until": 13,
       "status": "upcoming",
       "last_checked": "2026-11-03T21:28:28Z"
     },
@@ -641,7 +641,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-27",
       "next_basis": "estimated",
-      "days_until": 42,
+      "days_until": 38,
       "status": "upcoming",
       "last_checked": "2026-11-03T21:28:28Z"
     },
@@ -650,14 +650,14 @@
       "indicator": "cpi",
       "label": "CPI YoY",
       "source": "investing",
-      "last_release": "2026-11-16",
+      "last_release": "2026-12-14",
       "period_days": 31,
       "period_basis": "derived",
-      "next_release": "2026-12-17",
+      "next_release": "2027-01-14",
       "next_basis": "estimated",
-      "days_until": 1,
+      "days_until": 25,
       "status": "upcoming",
-      "last_checked": "2026-10-19T13:10:34Z"
+      "last_checked": "2026-12-20T22:16:50Z"
     },
     "NZD|cpi": {
       "currency": "NZD",
@@ -669,7 +669,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-21",
       "next_basis": "estimated",
-      "days_until": 36,
+      "days_until": 32,
       "status": "upcoming",
       "last_checked": "2026-10-26T14:09:30Z"
     },
@@ -683,7 +683,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-13",
       "next_basis": "estimated",
-      "days_until": 28,
+      "days_until": 24,
       "status": "upcoming",
       "last_checked": null
     },
@@ -697,7 +697,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-02",
       "next_basis": "estimated",
-      "days_until": 17,
+      "days_until": 13,
       "status": "upcoming",
       "last_checked": null
     },
@@ -711,7 +711,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-13",
       "next_basis": "estimated",
-      "days_until": 28,
+      "days_until": 24,
       "status": "upcoming",
       "last_checked": "2026-12-16T08:07:42Z"
     },
@@ -725,7 +725,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-08",
       "next_basis": "estimated",
-      "days_until": 23,
+      "days_until": 19,
       "status": "upcoming",
       "last_checked": "2026-12-11T14:02:40Z"
     },
@@ -739,7 +739,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-15",
       "next_basis": "estimated",
-      "days_until": -1,
+      "days_until": -5,
       "status": "due",
       "last_checked": "2026-11-13T14:00:58Z"
     },
@@ -753,7 +753,7 @@
       "period_basis": "derived",
       "next_release": "2027-03-31",
       "next_basis": "estimated",
-      "days_until": 105,
+      "days_until": 101,
       "status": "upcoming",
       "last_checked": null
     },
@@ -767,8 +767,8 @@
       "period_basis": "derived",
       "next_release": "2026-12-17",
       "next_basis": "estimated",
-      "days_until": 1,
-      "status": "upcoming",
+      "days_until": -3,
+      "status": "due",
       "last_checked": null
     },
     "NZD|ppi": {
@@ -781,7 +781,7 @@
       "period_basis": "default",
       "next_release": "2027-02-16",
       "next_basis": "estimated",
-      "days_until": 62,
+      "days_until": 58,
       "status": "upcoming",
       "last_checked": "2026-11-18T01:00:50Z"
     },
@@ -795,7 +795,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-01",
       "next_basis": "estimated",
-      "days_until": 16,
+      "days_until": 12,
       "status": "upcoming",
       "last_checked": null
     },
@@ -809,7 +809,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-01",
       "next_basis": "estimated",
-      "days_until": 16,
+      "days_until": 12,
       "status": "upcoming",
       "last_checked": null
     },
@@ -823,7 +823,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-12",
       "next_basis": "estimated",
-      "days_until": 27,
+      "days_until": 23,
       "status": "upcoming",
       "last_checked": null
     },
@@ -837,7 +837,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-31",
       "next_basis": "estimated",
-      "days_until": 15,
+      "days_until": 11,
       "status": "upcoming",
       "last_checked": null
     },
@@ -851,7 +851,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-06",
       "next_basis": "estimated",
-      "days_until": 21,
+      "days_until": 17,
       "status": "upcoming",
       "last_checked": null
     },
@@ -865,7 +865,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-21",
       "next_basis": "estimated",
-      "days_until": 5,
+      "days_until": 1,
       "status": "upcoming",
       "last_checked": null
     },
@@ -879,7 +879,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-01",
       "next_basis": "estimated",
-      "days_until": 16,
+      "days_until": 12,
       "status": "upcoming",
       "last_checked": null
     },
@@ -893,7 +893,7 @@
       "period_basis": "derived",
       "next_release": "2027-02-02",
       "next_basis": "estimated",
-      "days_until": 48,
+      "days_until": 44,
       "status": "upcoming",
       "last_checked": null
     },
@@ -907,7 +907,7 @@
       "period_basis": "default",
       "next_release": "2026-12-30",
       "next_basis": "exact",
-      "days_until": 14,
+      "days_until": 10,
       "status": "upcoming",
       "last_checked": null
     },
@@ -921,8 +921,8 @@
       "period_basis": "default",
       "next_release": "2026-12-17",
       "next_basis": "exact",
-      "days_until": 1,
-      "status": "upcoming",
+      "days_until": -3,
+      "status": "due",
       "last_checked": null
     },
     "GBP|rates": {
@@ -935,8 +935,8 @@
       "period_basis": "default",
       "next_release": "2026-12-17",
       "next_basis": "exact",
-      "days_until": 1,
-      "status": "upcoming",
+      "days_until": -3,
+      "status": "due",
       "last_checked": null
     },
     "JPY|rates": {
@@ -949,8 +949,8 @@
       "period_basis": "default",
       "next_release": "2026-12-18",
       "next_basis": "exact",
-      "days_until": 2,
-      "status": "upcoming",
+      "days_until": -2,
+      "status": "due",
       "last_checked": null
     },
     "CHF|rates": {
@@ -961,10 +961,10 @@
       "last_release": null,
       "period_days": 30,
       "period_basis": "default",
-      "next_release": "2026-12-16",
+      "next_release": "2027-03-18",
       "next_basis": "exact",
-      "days_until": 0,
-      "status": "due",
+      "days_until": 88,
+      "status": "upcoming",
       "last_checked": null
     },
     "AUD|rates": {
@@ -977,7 +977,7 @@
       "period_basis": "default",
       "next_release": "2026-12-22",
       "next_basis": "exact",
-      "days_until": 6,
+      "days_until": 2,
       "status": "upcoming",
       "last_checked": null
     },
@@ -991,7 +991,7 @@
       "period_basis": "default",
       "next_release": "2026-12-23",
       "next_basis": "exact",
-      "days_until": 7,
+      "days_until": 3,
       "status": "upcoming",
       "last_checked": null
     },
@@ -1005,7 +1005,7 @@
       "period_basis": "default",
       "next_release": "2027-02-10",
       "next_basis": "exact",
-      "days_until": 56,
+      "days_until": 52,
       "status": "upcoming",
       "last_checked": null
     },
@@ -1019,7 +1019,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-23",
       "next_basis": "estimated",
-      "days_until": 7,
+      "days_until": 3,
       "status": "upcoming",
       "last_checked": "2026-11-26T16:00:19Z"
     },
@@ -1033,7 +1033,7 @@
       "period_basis": "derived",
       "next_release": "2027-01-01",
       "next_basis": "estimated",
-      "days_until": 16,
+      "days_until": 12,
       "status": "upcoming",
       "last_checked": null
     },
@@ -1047,7 +1047,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-30",
       "next_basis": "estimated",
-      "days_until": 14,
+      "days_until": 10,
       "status": "upcoming",
       "last_checked": "2026-12-02T15:20:08Z"
     },
@@ -1061,7 +1061,7 @@
       "period_basis": "derived",
       "next_release": "2026-12-29",
       "next_basis": "estimated",
-      "days_until": 13,
+      "days_until": 9,
       "status": "upcoming",
       "last_checked": "2026-12-01T16:00:21Z"
     },
@@ -1075,8 +1075,8 @@
       "period_basis": "derived",
       "next_release": "2026-12-17",
       "next_basis": "estimated",
-      "days_until": 1,
-      "status": "upcoming",
+      "days_until": -3,
+      "status": "due",
       "last_checked": null
     },
     "JPY|household_spending": {
@@ -1089,7 +1089,7 @@
       "period_basis": "default",
       "next_release": "2027-01-06",
       "next_basis": "estimated",
-      "days_until": 21,
+      "days_until": 17,
       "status": "upcoming",
       "last_checked": "2026-12-09T09:12:46Z"
     }
