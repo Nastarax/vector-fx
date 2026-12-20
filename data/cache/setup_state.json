@@ -7,7 +7,7 @@
  "AUDCAD": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 11
+  "loc": 12
  },
  "PLATINUM": {
   "setup": "watch",
@@ -17,27 +17,27 @@
  "USDCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 89
+  "loc": 90
  },
  "GBPJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 14
+  "loc": 7
  },
  "AUDJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 8
+  "loc": 9
  },
  "CHFJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 11
+  "loc": 4
  },
  "EURNZD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 64
+  "loc": 56
  },
  "GBPNZD": {
   "setup": null,
@@ -47,7 +47,7 @@
  "AUDNZD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 16
+  "loc": 13
  },
  "NIKKEI": {
   "setup": null,
@@ -59,25 +59,25 @@
   "bias": "Neutral",
   "loc": 59
  },
+ "CADJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 42
+ },
  "USDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 88
+  "loc": 91
  },
  "EURJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 0
- },
- "CADJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 41
+  "loc": 2
  },
  "EURCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 2
+  "loc": 4
  },
  "GBPCAD": {
   "setup": null,
@@ -107,7 +107,7 @@
  "NZDJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 12
+  "loc": 10
  },
  "EURGBP": {
   "setup": null,
@@ -122,32 +122,32 @@
  "GBPCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 73
+  "loc": 74
  },
  "AUDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 42
+  "loc": 38
  },
  "NZDCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 20
+  "loc": 19
  },
  "EURAUD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 74
+  "loc": 76
  },
  "EURCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 81
+  "loc": 79
  },
  "CADCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 94
+  "loc": 92
  },
  "EURUSD": {
   "setup": null,
@@ -167,7 +167,7 @@
  "NZDCHF": {
   "setup": "mid",
   "bias": "Bearish",
-  "loc": 60
+  "loc": 53
  },
  "SILVER": {
   "setup": "extended",
