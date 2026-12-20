@@ -12,7 +12,7 @@
  "PLATINUM": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 24
+  "loc": 23
  },
  "USDCAD": {
   "setup": null,
@@ -37,7 +37,7 @@
  "EURNZD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 63
+  "loc": 64
  },
  "GBPNZD": {
   "setup": null,
@@ -172,6 +172,6 @@
  "SILVER": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 19
+  "loc": 22
  }
 }
