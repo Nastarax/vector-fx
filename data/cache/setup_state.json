@@ -59,11 +59,6 @@
   "bias": "Neutral",
   "loc": 59
  },
- "CADJPY": {
-  "setup": null,
-  "bias": "Neutral",
-  "loc": 41
- },
  "USDCHF": {
   "setup": null,
   "bias": "Neutral",
@@ -73,6 +68,11 @@
   "setup": null,
   "bias": "Neutral",
   "loc": 0
+ },
+ "CADJPY": {
+  "setup": null,
+  "bias": "Neutral",
+  "loc": 41
  },
  "EURCAD": {
   "setup": null,
