@@ -37756,11 +37756,11 @@
  },
  "2026-12-21": {
   "date": "2026-12-21",
-  "front": "CLF27.NYM",
-  "m12": "CLZ27.NYM",
-  "front_px": 82.02,
-  "m12_px": 71.37,
-  "spread_pct": 12.985,
+  "front": "CLG27.NYM",
+  "m12": "CLF28.NYM",
+  "front_px": 81.3,
+  "m12_px": 70.54,
+  "spread_pct": 13.235,
   "source": "yfinance"
  }
 }
