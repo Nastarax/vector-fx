@@ -5,24 +5,24 @@
   "loc": 90
  },
  "EURNZD": {
-  "setup": "mid",
+  "setup": "watch",
   "bias": "Bullish",
-  "loc": 49
+  "loc": 20
  },
  "AUDCAD": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 14
+  "loc": 15
  },
  "PLATINUM": {
   "setup": "watch",
   "bias": "Bullish",
-  "loc": 21
+  "loc": 20
  },
  "EURJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 9
+  "loc": 8
  },
  "AUDJPY": {
   "setup": null,
@@ -32,22 +32,22 @@
  "CHFJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 17
+  "loc": 18
  },
  "EURCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 3
+  "loc": 2
  },
  "AUDNZD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 15
+  "loc": 17
  },
  "NIKKEI": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 60
+  "loc": 50
  },
  "NASDAQ": {
   "setup": null,
@@ -62,17 +62,17 @@
  "GBPJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 17
+  "loc": 15
  },
  "EURGBP": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 49
+  "loc": 51
  },
  "USDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 86
+  "loc": 85
  },
  "CADJPY": {
   "setup": null,
@@ -82,32 +82,32 @@
  "GBPNZD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 44
+  "loc": 16
  },
  "DAX": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 54
+  "loc": 47
  },
  "EURAUD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 69
+  "loc": 68
  },
  "GBPCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 6
+  "loc": 4
  },
  "UK100": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 68
+  "loc": 61
  },
  "EURUSD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 6
+  "loc": 5
  },
  "AUDUSD": {
   "setup": null,
@@ -117,57 +117,57 @@
  "NZDJPY": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 32
+  "loc": 35
  },
  "EURCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 66
+  "loc": 63
  },
  "AUDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 45
+  "loc": 44
  },
  "NZDCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 25
+  "loc": 26
  },
  "GBPUSD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 9
+  "loc": 8
  },
  "GBPAUD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 72
+  "loc": 71
  },
  "GBPCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 65
+  "loc": 62
  },
  "CADCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 97
+  "loc": 96
  },
  "XAUUSD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 26
+  "loc": 25
  },
  "NZDUSD": {
   "setup": "extended",
   "bias": "Bearish",
-  "loc": 22
+  "loc": 23
  },
  "NZDCHF": {
   "setup": "watch",
   "bias": "Bearish",
-  "loc": 72
+  "loc": 96
  },
  "SILVER": {
   "setup": "extended",
