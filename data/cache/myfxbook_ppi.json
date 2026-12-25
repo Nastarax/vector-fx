@@ -1,10 +1,10 @@
 {
   "CHF": {
-    "date": "2026-11-15",
-    "actual": 0.9,
-    "consensus": 0.0,
-    "forecast": 0.0,
-    "previous": -0.2
+    "date": "2026-12-20",
+    "actual": 1.8,
+    "consensus": 2.0,
+    "forecast": 2.0,
+    "previous": 0.9
   },
   "AUD": {
     "date": "2026-12-30",
