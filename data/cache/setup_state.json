@@ -97,7 +97,7 @@
  "PLATINUM": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 41
+  "loc": 40
  },
  "USDCAD": {
   "setup": null,
@@ -122,7 +122,7 @@
  "XAUUSD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 30
+  "loc": 31
  },
  "GBPJPY": {
   "setup": null,
@@ -132,7 +132,7 @@
  "SILVER": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 18
+  "loc": 21
  },
  "GBPUSD": {
   "setup": null,
