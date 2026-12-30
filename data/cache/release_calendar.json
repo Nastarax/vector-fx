@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T06:00:19Z",
+  "generated": "2026-12-30T09:00:59Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -55,7 +55,7 @@
       "next_basis": "estimated",
       "days_until": -1,
       "status": "due",
-      "last_checked": "2026-12-30T00:01:01Z"
+      "last_checked": "2026-12-30T09:00:59Z"
     },
     "CHF|gdp": {
       "currency": "CHF",
@@ -1063,7 +1063,7 @@
       "next_basis": "estimated",
       "days_until": -1,
       "status": "due",
-      "last_checked": "2026-12-30T00:01:01Z"
+      "last_checked": "2026-12-30T09:00:59Z"
     },
     "USD|jobless_claims": {
       "currency": "USD",
