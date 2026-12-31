@@ -37821,9 +37821,9 @@
   "date": "2026-12-31",
   "front": "CLG27.NYM",
   "m12": "CLF28.NYM",
-  "front_px": 81.06,
-  "m12_px": 70.48,
-  "spread_pct": 13.052,
+  "front_px": 80.56,
+  "m12_px": 70.26,
+  "spread_pct": 12.785,
   "source": "yfinance"
  }
 }
