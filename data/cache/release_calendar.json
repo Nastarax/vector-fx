@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T06:00:18Z",
+  "generated": "2027-01-01T07:04:38Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -244,12 +244,12 @@
       "indicator": "spmi",
       "label": "Services PMI",
       "source": "investing",
-      "last_release": "2026-12-03",
+      "last_release": "2026-12-16",
       "period_days": 30,
       "period_basis": "default",
-      "next_release": "2027-01-02",
+      "next_release": "2027-01-15",
       "next_basis": "estimated",
-      "days_until": 1,
+      "days_until": 14,
       "status": "upcoming",
       "last_checked": "2026-11-04T19:04:39Z"
     },
@@ -258,12 +258,12 @@
       "indicator": "spmi",
       "label": "Services PMI",
       "source": "investing",
-      "last_release": "2026-12-03",
+      "last_release": "2026-12-16",
       "period_days": 30,
       "period_basis": "default",
-      "next_release": "2027-01-02",
+      "next_release": "2027-01-15",
       "next_basis": "estimated",
-      "days_until": 1,
+      "days_until": 14,
       "status": "upcoming",
       "last_checked": "2026-11-04T19:04:39Z"
     },

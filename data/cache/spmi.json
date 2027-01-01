@@ -6,16 +6,16 @@
     "previous": 54.5
   },
   "EUR": {
-    "date": "2026-12-03",
-    "actual": 51.4,
-    "forecast": 51.2,
+    "date": "2026-12-16",
+    "actual": 50.9,
+    "forecast": 51.6,
     "previous": 51.4
   },
   "GBP": {
-    "date": "2026-12-03",
-    "actual": 53.3,
-    "forecast": 52.0,
-    "previous": 52.8
+    "date": "2026-12-16",
+    "actual": 50.5,
+    "forecast": 53.0,
+    "previous": 53.3
   },
   "AUD": {
     "date": "2026-12-02",
