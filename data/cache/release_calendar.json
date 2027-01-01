@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T08:04:36Z",
+  "generated": "2027-01-01T09:16:30Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -55,7 +55,7 @@
       "next_basis": "estimated",
       "days_until": -3,
       "status": "due",
-      "last_checked": "2027-01-01T00:11:00Z"
+      "last_checked": "2027-01-01T09:16:30Z"
     },
     "CHF|gdp": {
       "currency": "CHF",
@@ -181,7 +181,7 @@
       "next_basis": "estimated",
       "days_until": -1,
       "status": "due",
-      "last_checked": "2027-01-01T00:11:00Z"
+      "last_checked": "2027-01-01T09:16:30Z"
     },
     "AUD|mpmi": {
       "currency": "AUD",
@@ -1063,7 +1063,7 @@
       "next_basis": "estimated",
       "days_until": -3,
       "status": "due",
-      "last_checked": "2027-01-01T00:11:00Z"
+      "last_checked": "2027-01-01T09:16:30Z"
     },
     "USD|jobless_claims": {
       "currency": "USD",
