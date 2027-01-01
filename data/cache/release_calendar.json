@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T16:13:43Z",
+  "generated": "2027-01-01T00:11:00Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -55,7 +55,7 @@
       "next_basis": "estimated",
       "days_until": -2,
       "status": "due",
-      "last_checked": "2026-12-30T09:00:59Z"
+      "last_checked": "2027-01-01T00:11:00Z"
     },
     "CHF|gdp": {
       "currency": "CHF",
@@ -125,21 +125,21 @@
       "next_basis": "estimated",
       "days_until": 0,
       "status": "due",
-      "last_checked": "2026-12-04T00:23:14Z"
+      "last_checked": "2027-01-01T00:11:00Z"
     },
     "EUR|mpmi": {
       "currency": "EUR",
       "indicator": "mpmi",
       "label": "Manufacturing PMI",
       "source": "investing",
-      "last_release": "2026-12-01",
+      "last_release": "2026-12-16",
       "period_days": 30,
       "period_basis": "default",
-      "next_release": "2026-12-31",
+      "next_release": "2027-01-15",
       "next_basis": "estimated",
-      "days_until": 0,
-      "status": "due",
-      "last_checked": "2026-12-04T02:10:57Z"
+      "days_until": 15,
+      "status": "upcoming",
+      "last_checked": "2027-01-01T00:11:00Z"
     },
     "GBP|mpmi": {
       "currency": "GBP",
@@ -181,7 +181,7 @@
       "next_basis": "estimated",
       "days_until": 0,
       "status": "due",
-      "last_checked": "2026-12-31T15:14:21Z"
+      "last_checked": "2027-01-01T00:11:00Z"
     },
     "AUD|mpmi": {
       "currency": "AUD",
@@ -209,7 +209,7 @@
       "next_basis": "estimated",
       "days_until": 0,
       "status": "due",
-      "last_checked": "2026-12-04T02:10:57Z"
+      "last_checked": "2027-01-01T00:11:00Z"
     },
     "NZD|mpmi": {
       "currency": "NZD",
@@ -1063,7 +1063,7 @@
       "next_basis": "estimated",
       "days_until": -2,
       "status": "due",
-      "last_checked": "2026-12-30T09:00:59Z"
+      "last_checked": "2027-01-01T00:11:00Z"
     },
     "USD|jobless_claims": {
       "currency": "USD",
