@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:14:25Z",
+  "generated": "2027-01-01T15:15:40Z",
   "entries": {
     "USD|gdp": {
       "currency": "USD",
@@ -125,7 +125,7 @@
       "next_basis": "estimated",
       "days_until": -1,
       "status": "due",
-      "last_checked": "2027-01-01T00:11:00Z"
+      "last_checked": "2027-01-01T15:15:40Z"
     },
     "EUR|mpmi": {
       "currency": "EUR",
