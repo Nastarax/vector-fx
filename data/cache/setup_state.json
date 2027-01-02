@@ -37,7 +37,7 @@
  "AUDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 60
+  "loc": 84
  },
  "SILVER": {
   "setup": null,
@@ -107,7 +107,7 @@
  "NZDCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 87
+  "loc": 93
  },
  "EURJPY": {
   "setup": null,
@@ -127,7 +127,7 @@
  "EURCAD": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 8
+  "loc": 1
  },
  "NZDCAD": {
   "setup": null,
@@ -157,7 +157,7 @@
  "GBPCHF": {
   "setup": null,
   "bias": "Neutral",
-  "loc": 56
+  "loc": 70
  },
  "UK100": {
   "setup": null,
@@ -170,8 +170,8 @@
   "loc": 82
  },
  "EURAUD": {
-  "setup": "mid",
+  "setup": "extended",
   "bias": "Bearish",
-  "loc": 50
+  "loc": 20
  }
 }
